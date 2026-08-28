@@ -1,4 +1,4 @@
-## Step 1
+# Step 1
 
 ***
 **Step 1.A Click Link Below**
@@ -22,7 +22,7 @@ Continue with the download by selecting the download button.
 
 <img width="767" height="245" alt="image" src="https://github.com/user-attachments/assets/ba7d15ee-da18-4878-9ff5-729fdce832c3" />
 
-## Step 2
+# Step 2
 ***
 **Step 2.A Extract Files**
 
@@ -32,7 +32,7 @@ Extract files from the zip folder locally by selecting "Extract All"
 <img width="1087" height="266" alt="image" src="https://github.com/user-attachments/assets/b1a5afe2-594c-42fd-9927-5d359343726a" />
 
 
-## Step 3 
+# Step 3 
 ***
 **Step 3.A Begin Installation Wizard**
 
